@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(214, 234, 252);
+}
+
+.container{
+    border: 2px solid rgb(255, 255, 255);
+    width: 50%;
+    height: 500px;
+    margin: 0 auto;
+    margin-top: 110px;
+    background-color: white;
+    border-radius: 32px;
+    display: flex;
+}
+
+/* Left-section */
+.left-section{
+    padding: 20px 30px;
+    border: 2px solid white;
+    width: 50%;
+    height: 100%;
+    border-top-left-radius: 29px;
+    border-bottom-left-radius: 29px;
+    background-color: white;
+}
+
+.left-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.calculator-card {
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #5d6d7e;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-wrapper {
+    display: flex;
+    border: 1px solid #ccd1d1;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+
+.input-wrapper input {
+    border: none;
+    padding: 10px 15px;
+    width: 100%;
+    outline: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.input1, .input2 {
+    background-color: #eaf2f8;
+    color: #4d5656;
+    padding: 10px 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.radio-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccd1d1;
+    padding: 12px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.radio-container input {
+    margin-right: 15px;
+    width: 18px;
+    height: 18px;
+}
+
+.radio-label {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 280px;
+    border: 5px solid #d4e157;
+    height: 50px;
+    border-radius: 25px;
+    background-color: #d4e157;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 16px;
+}
+
+
+/* right-section */
+.right-section{
+    width: 50%;
+    height: 100%;
+    border: 29px;
+    background-color: rgb(40, 65, 82);
+    border-bottom-left-radius: 65px;
+     border-bottom-right-radius: 29px;
+    border-top-right-radius: 29px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right-section img {
+    margin-top: 100px;
+    width: 160px;
+}
+
+.right-section h2 {
+    margin: 20px;
+    color:  white;
+}
+
+.right-section p {
+    width: 85%;
+    text-align: center;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.6);
+}
+

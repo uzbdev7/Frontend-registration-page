@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2-rasm</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="left-top">
+                <h2>Mortgage Calculator</h2>
+                <a href="#">Clear All</a>
+            </div>
+
+            <div class="calculator-card">
+                <div class="input-group">
+                    <label>Mortgage Amount</label>
+                        <div class="input-wrapper">
+                            <span class="input2">£</span>
+                            <input type="number">
+                        </div>
+                </div>
+
+                <div class="row">
+                            <div class="input-group">
+                                <label>Mortgage Term</label>
+                                <div class="input-wrapper reverse">
+                                    <input type="number">
+                                    <span class="input1">years</span>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label>Interest Rate</label>
+                                <div class="input-wrapper reverse">
+                                    <input type="number">
+                                    <span class="input2">%</span>
+                                </div>
+                            </div>
+                </div>
+
+                    <div class="input-group">
+                        <label>Mortgage Type</label>
+
+                        <div class="radio-group">
+                            <label class="radio-container">
+                                <input type="radio" name="mortgage-type" checked>
+                                <span class="radio-label">Repayment</span>
+                            </label>
+                            <label class="radio-container">
+                                <input type="radio" name="mortgage-type">
+                                <span class="radio-label">Interest Only</span>
+                            </label>
+                        </div>
+                    </div>
+            </div>
+                     <button class="btn">Calculate repayments</button>
+        </div>
+        
+        <div class="right-section">
+            <img src="images/illustration-empty.svg" alt="">
+            <h2>Results shown here</h2>
+            <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+        </div>
+
+
+    </div>
+</body>
+</html>
